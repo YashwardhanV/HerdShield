@@ -31,4 +31,4 @@ curl --fail http://localhost:8080/actuator/health
 ./scripts/run-benchmarks.sh
 ```
 
-Do not fill benchmark or resume metrics until those commands produce actual raw results.
+Do not fill benchmark metrics until those commands produce actual raw results.

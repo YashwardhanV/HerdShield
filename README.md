@@ -189,7 +189,7 @@ Run all supplied scenarios after the stack is healthy:
 ./scripts/run-benchmarks.sh
 ```
 
-Raw JSON is written to `benchmark-results/`. Copy only measured results into [BENCHMARK_RESULTS.md](docs/BENCHMARK_RESULTS.md) and the metrics-based resume bullets. The repository intentionally ships with no fabricated numbers.
+Raw JSON is written to `benchmark-results/`. Copy only measured results into [BENCHMARK_RESULTS.md](docs/BENCHMARK_RESULTS.md). The repository intentionally ships with no fabricated numbers.
 
 ## Repository map
 
@@ -200,8 +200,7 @@ backend/                  Spring Boot application and tests
   src/main/.../experiment controlled worker engine
 frontend/                 React dashboard
 scripts/                  reproducible benchmark runner
-docs/                     design, references, interview and resume material
-SDE1_AUDIT.md             scope and interview-defensibility audit
+docs/                     design, references, benchmarks and verification
 docker-compose.yml        PostgreSQL + backend + frontend
 ```
 
@@ -220,6 +219,3 @@ docker-compose.yml        PostgreSQL + backend + frontend
 - [Reference review](docs/REFERENCES.md)
 - [Benchmark protocol/results template](docs/BENCHMARK_RESULTS.md)
 - [Verification status](docs/VERIFICATION.md)
-- [Interview guide](docs/INTERVIEW_GUIDE.md)
-- [Resume bullets](docs/RESUME_BULLETS.md)
-- [SDE-1 audit](SDE1_AUDIT.md)
