@@ -179,7 +179,7 @@ The concurrency suite covers:
 - repeated missing keys;
 - one refresh under 100 stale callers;
 - bounded deterministic TTL jitter;
-- PostgreSQL type behavior through Testcontainers (skipped only when Docker is unavailable).
+- PostgreSQL type behavior through Testcontainers (requires a running Docker daemon).
 
 ## Benchmarks
 
